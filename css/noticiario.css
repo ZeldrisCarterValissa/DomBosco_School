@@ -1,0 +1,227 @@
+@font-face{
+src:url("../fontes/AgetaChubbyDemo.otf");
+font-family: myfonte;}
+    *{padding:0px; margin:0px; font-family: myfonte;}
+    header{ padding:30px; background-color: whitesmoke; border-top:10px solid orange;}
+    nav{display: flex;}
+    .logo{color:orange; font-family: myfonte_sec; margin-top: 10px;}
+    .logo a{text-decoration: none; color:#334272;}
+    .link{margin-left: 100px; margin-top: 10px;}
+    .link a{text-decoration: none; color:orange; margin-left: 10px;}
+    .pesquisa input{padding:15px; background-color: white; border:none; border-radius:30px; 
+     margin-left: 50px; box-shadow: 0px 0px 3px #00000011;}
+    .pesquisa img{width: 10px;}
+    .pesquisa button{border:none; background-color:orange; padding:5px; border-radius:50px;
+     margin-left: -30px; cursor: pointer;}
+     .linke{position: relative;}
+     .linke::after{position: absolute; content: " "; width: 0%; height: 4px; top:30px; left: 0px;
+    background-color: orange; transition: width .3s;}
+    .linke:hover::after{width: 100%;}
+    strong{background-color: orange; padding: 10px; color:white; border-radius:30px; font-size: 0.8rem;
+    margin-left: 10px;}
+    .noticiario{display: flex; margin-left: 30px; margin-top: 20px;}
+    .noticias-b{margin-left: 50px;}
+    .hero-noticias{padding:50px; color:#334272; margin-top: 30px;}
+    .hero-noticias h2{ text-align: center;}
+    .hero-noticias hr{margin-top: 20px; width: 50px; margin-left: 430px; color:#334272}
+    .hero-noticias a{text-decoration: none; color:white; background-color: #334272; padding:10px;
+    border-top-right-radius: 20px; border-bottom-left-radius: 20px; margin-left: 630px;}
+    .descri{position: absolute; background-color: white; color:orange; padding:20px; text-align: center;}
+    .imagem img{width: 400px; width: 400px;}
+    .conteudo h2{color: orange; margin-top: 30px;}
+    .conteudo p{width: 400px; margin-top: 20px; color:#00000060; text-align: justify;}
+    .conteudo a{text-decoration: none; color:white; background-color: orange; padding:10px;
+    border-radius:30px;}
+    .conteudo{border-top:3px solid orange; margin-top: -5px;}
+    .conteudo a:hover{border:1px solid orange; background-color: white; color:orange; transition: all .5s;}
+    .mais{text-align: center; margin-top: 110px; }
+    .mais a{text-decoration: none; border:1px solid orange;
+    padding:10px; color:orange; border-radius:5px;}
+
+    .outras{background-color: whitesmoke; padding:30px; margin-top: 50px;}
+    .outras h3{color:#334272; text-align: center; margin-top: 10px;}
+    .outras hr{width: 50px; margin-left: 440px; margin-top: 20px; color:#334272;}
+
+
+    /* RESPONSIVIDADE - PÁGINA NOTICIÁRIOS */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .cabeca {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .link {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .pesquisa {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .pesquisa input {
+        width: 70%;
+    }
+    
+    .hero-noticias h2 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    
+    .noticiario {
+        flex-direction: column;
+        gap: 20px;
+        padding: 1rem;
+    }
+    
+    .noticias-b {
+        width: 100%;
+        flex-direction: column;
+    }
+    
+    .descri {
+        order: 1;
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+        padding: 10px;
+    }
+    
+    .imagem {
+        order: 2;
+        text-align: center;
+    }
+    
+    .imagem img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .conteudo {
+        order: 3;
+        text-align: center;
+        padding: 15px;
+    }
+    
+    .mais a {
+        padding: 12px 25px;
+        font-size: 0.9rem;
+    }
+    
+    .outras h3 {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .cabeca {
+        padding: 10px;
+    }
+    
+    .logo h3 {
+        font-size: 1.2rem;
+    }
+    
+    .link {
+        gap: 10px;
+    }
+    
+    .linke, .link strong {
+        font-size: 0.9rem;
+    }
+    
+    .pesquisa input {
+        width: 65%;
+        padding: 8px;
+    }
+    
+    .pesquisa button img {
+        width: 16px;
+        height: 16px;
+    }
+    
+    .hero-noticias {
+        padding: 1rem;
+    }
+    
+    .hero-noticias h2 {
+        font-size: 1.3rem;
+    }
+    
+    .noticiario {
+        padding: 0.5rem;
+        gap: 15px;
+    }
+    
+    .noticias-b {
+        margin-bottom: 15px;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    
+    .descri {
+        padding: 8px;
+        gap: 15px;
+    }
+    
+    .descri h2 {
+        font-size: 1.1rem;
+    }
+    
+    .descri h3 {
+        font-size: 0.9rem;
+    }
+    
+    .conteudo h2 {
+        font-size: 1.2rem;
+    }
+    
+    .conteudo p {
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+    
+    .conteudo a {
+        font-size: 0.85rem;
+        padding: 6px 15px;
+    }
+    
+    .mais {
+        padding: 1rem;
+    }
+    
+    .mais a {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+    
+    .outras {
+        padding: 1rem;
+    }
+    
+    .outras h3 {
+        font-size: 1.1rem;
+    }
+}
+
+/* Evitar barra de rolagem horizontal */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}

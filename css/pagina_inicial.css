@@ -1,0 +1,186 @@
+@font-face{
+src:url("../fontes/AgetaChubbyDemo.otf");
+font-family: myfonte;
+}
+*{padding:0px; margin:0px; font-family: myfonte;}
+header{ padding:30px; background-color: whitesmoke; border-top:10px solid orange;}
+nav{ display: flex;}
+.logo{color:orange; font-family: myfonte_sec; margin-top: 10px;}
+.logo a{text-decoration: none; color:#334272;}
+.link{margin-left: 100px; margin-top: 10px;}
+.link a{text-decoration: none; color:orange; margin-left: 10px;}
+.pesquisa input{padding:15px; background-color: white; border:none; border-radius:30px; 
+ margin-left: 50px; box-shadow: 0px 0px 3px #00000011;}
+.pesquisa img{width: 10px;}
+.pesquisa button{border:none; background-color:orange; padding:5px; border-radius:50px;
+ margin-left: -30px; cursor: pointer;}
+ .linke{position: relative;}
+ .linke::after{position: absolute; content: " "; width: 0%; height: 4px; top:30px; left: 0px;
+background-color: orange; transition: width .3s;}
+.linke:hover::after{width: 100%;}
+.hero-cont{text-align: center; }
+.hero-cont h1{color:#f1a20f;}
+.hero-cont p{color:#0000005e; margin-top: 10px;}
+.cont-link{margin-top: 30px;}
+.cont-link a{text-decoration: none;}
+.hero{width: 100%; height: 50vh; position: absolute;top: 15%; left: 0;}
+.hero-alinha{ position: absolute; top: 0; margin-top: 10px; padding: 10% 0;}
+.hero-titulo{color: #fff; padding-bottom: 20px;}
+.hero-texto{width: 50%;}
+
+.btn-grupo{margin: 20px 0;}
+.btn-grupo button{background: transparent; padding: 10px; border-bottom-left-radius: 20px; border-top-right-radius: 20px;
+background-color: orange; border:none; color: white;}
+.btn-grupo button.active{background: #334272; border: 0; padding: 10px 20px; border-bottom-left-radius: 20px;
+border-top-right-radius: 20px;color:white;}
+
+.text{background-color: rgba(0, 0, 0, 0.664); width: 100vw; height: 70vh;}
+.centraliza{padding:50px;}
+.hero-cont{text-align: center;margin-top: 500px; }
+.hero-cont h1{color:#f1a20f;}
+.hero-cont p{color:#0000005e; margin-top: 10px;}
+.cont-link{margin-top: 30px;}
+.cont-link a{text-decoration: none;}
+#inscre{padding:10px; color:white; background-color: orange; border-radius:30px; border:none;}
+#confirm{background-color: #334272; padding:10px; color:white; border-radius:30px; border:none;}
+.hero-imagem{margin-top: 20px;}
+.hero-conheca{background-color: #334272; border-top:8px solid orange; padding:30px; display: flex;}
+.conheca{margin-top: 80px; margin-left: 30px;}
+.conheca h1{color:white;}
+.conheca p{ width: 400px; margin-top: 10px;}
+.conheca a{text-decoration: none; margin:20px 0;}
+#locali{padding:10px; background-color: orange; color:white; border-top-right-radius: 20px;
+border-bottom-left-radius: 20px; border:none; }
+#classe{padding:10px; border:1px solid orange; border-top-right-radius: 20px;
+border-bottom-left-radius: 20px; color:orange; border:none; background-color: white;}
+
+.conheca-img{margin-top: 150px;}
+.conheca-img img{width: 350px; margin-left: 100px;}
+
+
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+/* RESPONSIVIDADE APENAS - PÁGINA PRINCIPAL */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .cabeca {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .link {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .hero-titulo {
+        font-size: 2rem;
+    }
+    
+    .hero-cont, 
+    .hero-conheca {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+    
+    .cont-link {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .btn-grupo {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .btn-grupo button {
+        width: 200px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .cabeca {
+        padding: 10px;
+    }
+    
+    .logo h3 {
+        font-size: 1.2rem;
+    }
+    
+    .link {
+        gap: 10px;
+    }
+    
+    .linke {
+        font-size: 0.9rem;
+    }
+    
+    .pesquisa {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .pesquisa input {
+        width: 70%;
+    }
+    
+    .hero-titulo {
+        font-size: 1.5rem;
+    }
+    
+    .hero-texto {
+        font-size: 0.9rem;
+    }
+    
+    .cont h1,
+    .conheca h1 {
+        font-size: 1.5rem;
+    }
+    
+    .cont p,
+    .conheca p {
+        font-size: 0.9rem;
+    }
+    
+    .cont-link {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .cont-link button {
+        width: 100%;
+    }
+    
+    .conheca button {
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+    .hero-imagem img,
+    .conheca-img img {
+        max-width: 100%;
+        height: auto;
+    }
+}

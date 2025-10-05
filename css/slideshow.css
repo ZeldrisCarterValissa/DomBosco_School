@@ -1,0 +1,64 @@
+
+.sliders{
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+    margin-top: 2%;
+}
+
+.sliders .slide{ 
+    width: 500%;
+    animation-name: animação;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+}
+
+.sliders .slide .slide-tela{
+    width: 19.9%;
+    display: inline-block;
+    height: 80vh;
+}
+
+.sliders .slide .slide-tela .slide01{
+    background: url(../img/escola\ 02.jpg) no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 70vh;
+}
+
+.sliders .slide .slide-tela .slide02{
+    background: url(../img/escolaweb-capas-artigos-5-maneiras-de-engajar-os-alunos-nas-atividades-escolares-1.jpg) no-repeat;
+    background-size: cover;
+    height: 70vh
+}
+
+.sliders .slide .slide-tela .slide03{
+    background: url(../img/escola\ 04.jpg) no-repeat;
+    background-size: cover;
+    height: 70vh
+}
+
+.sliders .slide .slide-tela .slide04{
+    background: url(../img/escola-fb2.webp) no-repeat;
+    background-size: cover;
+    height: 70vh;
+}
+
+.sliders .slide .slide-tela .slide05{
+    background: url(../img/escola\ 03.jpg) no-repeat;
+    background-size: cover;
+    height:70vh;
+}
+
+@keyframes animação{
+    0% { margin-left: 0;}
+    20% { margin-left: 0;}
+    25%{ margin-left: -100%;}
+    45%{ margin-left: -100%;}
+    50%{ margin-left: -200%;}
+    70%{ margin-left: -200%;}
+    75%{margin-left: -300%;}
+    90%{margin-left: -300%;}
+    100%{margin-left: -400%;}
+
+}
